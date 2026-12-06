@@ -84,7 +84,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
+| S. No. | Generated EMF Eg (V) | Field Current (A) |
 |:---:|:---:|:---:|
 | 1 | 115| 0.16 |
 | 2 | 120|0.18 |
@@ -116,12 +116,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 <img width="1080" height="1176" alt="image" src="https://github.com/user-attachments/assets/b202de1f-6c8a-4f7d-a359-cfef631b1cf5" />
+<img width="642" height="316" alt="image" src="https://github.com/user-attachments/assets/1501ea17-1e00-4ab7-aa2b-70b935505acd" />
 
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 <img width="3320" height="1908" alt="image" src="https://github.com/user-attachments/assets/b0a63d9d-0781-440f-a9e5-2fe68ae054d4" />
+<img width="1406" height="508" alt="image" src="https://github.com/user-attachments/assets/86371354-9bce-4033-9351-2d49f36cdce9" />
 
 
 **Figure 5:** Load characteristics
